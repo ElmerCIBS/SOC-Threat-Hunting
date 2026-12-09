@@ -86,3 +86,50 @@ Log in to the CyberOps Workstation VM (`analyst`), open a terminal, navigate to 
 ```bash
 cd lab.support.files/
 less logstash-tutorial.log
+```
+
+### 2. Execute Regex Searches Inside `less`
+
+Inside the `less` pager, type `/` followed by the regular expression to highlight and jump to matching entries:
+
+```text
+/^83
+/[A-Z]{2,4}
+/2015
+/05:22:2[0-9]
+/\.com
+/complete|GET
+/0{4}
+```
+
+**Navigation Controls in `less`:**
+- `n` — Jump to the next pattern match.
+- `N` — Jump to the previous pattern match.
+- `q` — Exit `less` and return to the shell prompt.
+
+### 3. Sample Matched Log Entry
+
+Running patterns such as `/^83`, `/\.com`, or `/complete|GET` highlights structured web access events like:
+
+```text
+83.149.9.216 - - [04/Jan/2015:05:13:42 +0000] "GET /presentations/logstash-monitorama-2013/images/kibana-dashboard3.png HTTP/1.1" 200 171717 "[http://semicomplete.com/presentations/logstash-monitorama-2013/](http://semicomplete.com/presentations/logstash-monitorama-2013/)" "Mozilla/5.0 ..."
+```
+
+---
+
+## Key Takeaways
+
+1. **Precision Filtering:** Anchors (`^`, `$`), character ranges (`[0-9]`, `[A-Z]`), and quantifiers (`{2,4}`) eliminate false-positive text matches when querying large log datasets.
+2. **Escaping Literals:** Characters such as `.` act as wildcards unless escaped (`\.`), which is critical when searching for IP addresses, file extensions, or domain names.
+3. **SOC Workflow Integration:** Mastering regex syntax directly transfers to SIEM query languages (Elastic/Kibana, Splunk), IDS/IPS rule writing (Snort/Suricata), and CLI log triage (`grep -E`, `awk`, `sed`).
+
+---
+
+## Disclaimer
+
+This repository documents an educational Cisco CyberOps lab (`27.2.9`) performed in a controlled virtual environment for defensive security and log-analysis training.
+
+---
+
+**Author:** Elmer C.  
+**GitHub:** [ElmerCIBS](https://github.com/ElmerCIBS)
