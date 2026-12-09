@@ -21,7 +21,7 @@ The exercise focuses on analyzing network traffic, identifying HTTP file transfe
 
 **Full Lab Documentation (PDF):**
 
-[View – Extract an Executable from a PCAP](docs/Extract_an_Executable_from_a_PCAP_EN.pdf)
+[View – Extract an Executable from a PCAP](Extract_an_Executable_from_a_PCAP_EN.pdf)
 
 ---
 
