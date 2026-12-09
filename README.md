@@ -1,10 +1,3 @@
----
-
-### 3. `README.md` principal actualizado (`SOC-Threat-Hunting/README.md`)
-
-Reemplaza el contenido del `README.md` de la raíz de tu repositorio para incluir esta segunda investigación en la tabla:
-
-```markdown
 # SOC & Threat Hunting Portfolio
 
 Hands-on Security Operations Center (SOC) investigations focused on network traffic analysis, PCAP inspection, log correlation, threat hunting, and malware triage.
